@@ -1,0 +1,9 @@
+{
+  "name": "ri4",
+  "version": "1.0.0",
+  "main": "testeModuloRI4.js",
+  "type": "module",
+  "scripts": {
+    "start": "node testeModuloRI4.js"
+  }
+}
